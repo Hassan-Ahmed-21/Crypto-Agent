@@ -1,0 +1,36 @@
+{
+    "BTC": {
+        "coin": "BTC",
+        "symbol": "BTC",
+        "launch_year": 2009,
+        "consensus": "Proof of Work",
+        "chain_type": "Blockchain",
+        "last_price": 45005.47,
+        "price_timestamp": "2026-01-08T19:29:33.403448+00:00",
+        "market_cap": 45005473752.671
+    },
+    "SOL": {
+        "coin": "SOL",
+        "symbol": "SOL",
+        "last_price": 141.95,
+        "price_timestamp": "2026-01-08T19:06:05.401210+00:00",
+        "market_cap": 141950584.44154784,
+        "consensus": "Proof of Stake"
+    },
+    "DOGE": {
+        "coin": "DOGE",
+        "symbol": "DOGE",
+        "last_price": 4.95,
+        "price_timestamp": "2026-01-08T19:30:33.156191+00:00",
+        "market_cap": 4951434.948180008,
+        "consensus": "Proof of Stake"
+    },
+    "ETH": {
+        "coin": "ETH",
+        "symbol": "ETH",
+        "last_price": 3504.6,
+        "price_timestamp": "2026-01-08T19:30:21.299444+00:00",
+        "market_cap": 3504600541.0605373,
+        "consensus": "Proof of Stake"
+    }
+}
